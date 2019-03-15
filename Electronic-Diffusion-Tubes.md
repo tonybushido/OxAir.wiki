@@ -1,1 +1,1 @@
-Some notes on how to herd your Alphasense Electronic Diffusion Tubes (ETDs).
+Some notes on how to herd your Alphasense Electronic Diffusion Tubes (ETDs). If you can herd cats you can work with these.
