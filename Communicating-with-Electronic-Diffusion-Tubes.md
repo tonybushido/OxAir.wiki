@@ -5,4 +5,4 @@ This how-to has been prepared for the LCON air quality working group. To connect
 ## Launch the Alphasense app
 Locate & launch the Alphasense app on the Android phone.
 
-![](https://github.com/tonybushido/OxAir/images/Screenshot_20190308-184707_resized.jpg)
+![](https://github.com/tonybushido/OxAir/tree/master/images/Screenshot_20190128-213541_resized.jpg)
