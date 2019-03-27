@@ -48,4 +48,4 @@ Settings >> Apps & Notifications >> Apps >> Alphasense EDT >> Force Stop
 
 ![](https://github.com/tonybushido/OxAir/blob/master/images/img007a.jpg)
 
-Now restart from the top of this work flow.
+Now restart from the top of this work flow. https://github.com/tonybushido/OxAir/wiki/Communicating-with-Electronic-Diffusion-Tubes#launch-the-alphasense-app
