@@ -14,7 +14,7 @@ After the a pause for the app to locate its satellites, your location will be di
 
 If you find you enter on another screen (most likely because the app was closed whilst on another screen on last use) click the back button (an the app) until you get back to the GeoTracker home screen.
 
-![](https://github.com/tonybushido/OxAir/blob/master/images/img025.jpg)
+![](https://github.com/tonybushido/OxAir/blob/master/images/img027.jpg)
 
 To start tracking your movements tap the red button with a white center to the bottom right of your screen. If you don't see it tap the screen, it should appear.
 
