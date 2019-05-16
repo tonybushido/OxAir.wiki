@@ -1,7 +1,7 @@
 This how-to has been prepared for OxAir & the LCON air quality working group to download data from an Alphasense EDT.  You need an Android phone with the Alphasense comms app installed. Connect the phone to the EDT & follow the work flow below. As always be patient, sometimes the Bluetooth connections between phone & EDT can be annoying.
 
 ## Downloading Data from the EDT
-With the phone app & EDT connected, see $$$, from the stacked dots menu select 'download'.
+With the phone app & EDT connected, select 'Download' from the stacked dots menu.
 
 ![](https://github.com/tonybushido/OxAir/blob/master/images/img008.jpg)
 
