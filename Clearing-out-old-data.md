@@ -27,7 +27,7 @@ When connected, from the stacked dots menu choose 'Erase Data on EDT' option.
 
 ![](https://github.com/tonybushido/OxAir/blob/master/images/img008.jpg)
 
-The app will ask if you're sure. You are.
+The app will ask if you're sure. You are. $$$TO DO. RESIZE IMAGES
 
 ![](https://github.com/tonybushido/OxAir/blob/master/images/Screenshot_20190517-175643.png?v=4&s=200)
 
