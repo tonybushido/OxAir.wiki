@@ -43,28 +43,5 @@ $$$ image
 The procedure above should have reset the EDT. To check from the EDT app, progress the workflow that you encountered the problem with originally. If not, go through the process again, perhaps  leaving the batteries out longer. Double-double check the manual to make sure everything else is good. Ask someone else to do it (normally does the trick). If all else fails ring Alphasense.
 
 # Resetting the EDT datetime
-The procedure above will have cleared the EDT's real time clock. You must now reset it using the mobile app to ensure you log measurements against the correct time.
-
-## Scan for your device 
-From the home screen on the EDT app, use either the left or right hand side menus on the app title bar.
-
-![](https://github.com/tonybushido/OxAir/blob/master/images/img002.jpg)
-![](https://github.com/tonybushido/OxAir/blob/master/images/img003.jpg) 
-
-## Select & connect
-
-![](https://github.com/tonybushido/OxAir/blob/master/images/img004.jpg) 
-![](https://github.com/tonybushido/OxAir/blob/master/images/img005.jpg)
-
-## Reset time & date
-When connected, from the stacked dots menu choose Set Time/Date
-
-![](https://github.com/tonybushido/OxAir/blob/master/images/img008.jpg)
-
-## Job done
-
-Hope this works for you, drop me a line if you have problems.
-
-
-
+The procedure above will have cleared the EDT's real time clock. You must now reset it using the mobile app to ensure you log measurements against the correct time. See https://github.com/tonybushido/OxAir/wiki/Setting-&-resetting-EDT-date-time
 
