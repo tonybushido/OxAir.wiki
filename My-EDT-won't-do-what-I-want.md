@@ -59,7 +59,7 @@ The procedure above will have cleared the EDT's real time clock. You must now re
 
 4. When connected, from the stacked dots menu choose Set Time/Date
 
-$$$ add image
+![](https://github.com/tonybushido/OxAir/blob/master/images/img008.jpg)
 
 4. Job done
 
