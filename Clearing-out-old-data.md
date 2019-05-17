@@ -7,8 +7,8 @@ As its not possible to perform partial downloads of data, if you don't wipe memo
 - you will potentially duplicate data on your Desktop
 - you generate a data management task especially if your EDT has been used in more than 1 location
 
-#Wiping the EDT memory
-The  steps below will help you clear the memory of your EDT
+# Wiping the EDT memory
+The steps below will help you clear the memory of your EDT
 
 ## Scan for your device
 From the home screen on the EDT app, use either the left or right hand side menus on the app title bar to scan for your device.
@@ -22,17 +22,17 @@ Select & connect with your chosen device. Sometimes they connect automatically, 
 ![](https://github.com/tonybushido/OxAir/blob/master/images/img004.jpg)
 ![](https://github.com/tonybushido/OxAir/blob/master/images/img005.jpg)
 
-## Reset time & date
+## Erasing Data on EDT
 When connected, from the stacked dots menu choose 'Erase Data on EDT' option.
 
 ![](https://github.com/tonybushido/OxAir/blob/master/images/img008.jpg)
 
 The app will ask if you're sure. You are.
 
-![](https://github.com/tonybushido/OxAir/blob/master/images/Screenshot_20190517-175643.png)
+![](https://github.com/tonybushido/OxAir/blob/master/images/Screenshot_20190517-175643.png?v=4&s=200)
 
 Then it will hour glass for a while.
 
-![](https://github.com/tonybushido/OxAir/blob/master/images/Screenshot_20190517-175838.png)
+![](https://github.com/tonybushido/OxAir/blob/master/images/Screenshot_20190517-175838.png?v=4&s=200)
 
 Job done.
