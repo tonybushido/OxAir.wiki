@@ -45,17 +45,26 @@ The procedure above should have reset the EDT. To check from the EDT app, progre
 # Resetting the EDT datetime
 The procedure above will have cleared the EDT's real time clock. You must now reset it using the mobile app to ensure you log measurements against the correct time.
 
-1. From the home screen on the EDT app, go to the stacked dot menu
+1. From the home screen on the EDT app, use either the left or right hand side menus on the app title bar.
 
-$$$ add image
+![](https://github.com/tonybushido/OxAir/blob/master/images/img002.jpg)
 
-2. Scan for you device, select & connect to it
+2. Scan for you device
 
-3. When connected, from the stacked dots menu choose Set Time/Date
+![](https://github.com/tonybushido/OxAir/blob/master/images/img003.jpg)
+
+3. Select & connect to it
+
+![](https://github.com/tonybushido/OxAir/blob/master/images/img005.jpg)
+
+4. When connected, from the stacked dots menu choose Set Time/Date
 
 $$$ add image
 
 4. Job done
 
 Hope this works for you, drop me a line if you have problems.
+
+
+
 
